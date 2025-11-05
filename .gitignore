@@ -1,0 +1,81 @@
+# ----------------------------
+# OS Files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Node.js
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.venv/
+env/
+venv/
+.Python
+
+# ----------------------------
+# Java / IntelliJ / Eclipse
+# ----------------------------
+*.class
+*.jar
+*.war
+*.ear
+*.log
+target/
+build/
+bin/
+out/
+*.iml
+.idea/
+*.project
+*.classpath
+*.settings/
+
+# ----------------------------
+# VS Code
+# ----------------------------
+.vscode/
+.history/
+*.code-workspace
+
+# ----------------------------
+# Logs and Temporary Files
+# ----------------------------
+logs/
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# ----------------------------
+# Mac and Windows System Files
+# ----------------------------
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ----------------------------
+# Others
+# ----------------------------
+coverage/
+dist/
+.cache/
+temp/
